@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title>入れてはいけない情報｜生成AI練習帖</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ</a>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="site-name" href="./index.html">マップへ戻る</a>
+      <p class="header-note">練習用。本物のAIには、つなぎません。</p>
+    </header>
+    <main id="main" tabindex="-1">
+      <p class="kicker kicker-a">コースA・個人情報</p>
+      <h1>入れてはいけない情報</h1>
+      <div data-already></div>
+      <p class="step-status" data-step-status aria-live="polite">ステップを読み込んでいます。</p>
+      <ol class="step-dots" data-step-dots aria-label="このステージのステップ"></ol>
+      <section class="sheet" aria-labelledby="step-title">
+        <h2 id="step-title" data-step-title tabindex="-1">読み込み中</h2>
+        <div data-step-panel></div>
+      </section>
+      <div class="step-nav">
+        <button type="button" data-prev>前のステップ</button>
+        <button type="button" class="primary" data-next disabled>次へ</button>
+      </div>
+      <div class="supporter">
+        <button type="button" class="supporter-toggle" data-supporter-toggle aria-expanded="false" aria-controls="supporter-panel">支援者メモを見る</button>
+        <div id="supporter-panel" data-supporter-panel hidden>
+          <h2>ねらい</h2>
+          <p>入れてよい文と、入れてはいけない情報を分け、伏せ字に直せるようにします。</p>
+          <h2>声かけ例</h2>
+          <ul>
+            <li>「名前、住所、病気や障害の名前、ほかの人のこと、パスワードは入れません。」</li>
+            <li>「作業の頼み方だけなら、送れます。」</li>
+            <li>「この文は架空の例です。本当の情報は入れません。」</li>
+          </ul>
+          <h2>つまずきやすい点</h2>
+          <ul>
+            <li>障害名を、分かってもらった方がよい、と考えて入れたがることがあります。この練習では入れません。事業所のルールがもっと厳しいときは、そのルールを優先します。</li>
+            <li>伏せ字にしても、ほかの文と合わせると人が分かる場合があります。迷ったら入れません。</li>
+            <li>パスワードは、伏せ字ではなく、書きません。</li>
+            <li>本物のサイトを開く前に、もう一度、口で確認します。</li>
+          </ul>
+        </div>
+      </div>
+      <noscript>
+        <p class="feedback retry">この練習は、JavaScript をオンにして開いてください。</p>
+      </noscript>
+    </main>
+    <footer class="site-footer">
+      <p>生成AI練習帖。コースA、個人情報です。</p>
+    </footer>
+  </div>
+  <script src="js/supporter.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/stage.js"></script>
+  <script src="js/stage-04.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title>はじめての質問｜生成AI練習帖</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ</a>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="site-name" href="./index.html">マップへ戻る</a>
+      <p class="header-note">練習用。本物のAIには、つなぎません。</p>
+    </header>
+    <main id="main" tabindex="-1">
+      <p class="kicker kicker-b">コースB・画面の操作</p>
+      <h1>はじめての質問</h1>
+      <div data-already></div>
+      <p class="step-status" data-step-status aria-live="polite">ステップを読み込んでいます。</p>
+      <ol class="step-dots" data-step-dots aria-label="このステージのステップ"></ol>
+      <section class="sheet" aria-labelledby="step-title">
+        <h2 id="step-title" data-step-title tabindex="-1">読み込み中</h2>
+        <div data-step-panel></div>
+      </section>
+      <div class="step-nav">
+        <button type="button" data-prev>前のステップ</button>
+        <button type="button" class="primary" data-next disabled>次へ</button>
+      </div>
+      <div class="supporter">
+        <button type="button" class="supporter-toggle" data-supporter-toggle aria-expanded="false" aria-controls="supporter-panel">支援者メモを見る</button>
+        <div id="supporter-panel" data-supporter-panel hidden>
+          <h2>ねらい</h2>
+          <p>文を入れる、送信を押す、返事を読む、追加で頼む、話題が変わったら新しいチャット、という流れを手で行います。</p>
+          <h2>声かけ例</h2>
+          <ul>
+            <li>「まず下の欄に文を入れます。次に送信です。」</li>
+            <li>「返事は作り物です。上の注意書きを一緒に読みましょう。」</li>
+            <li>「同じ話題の続きは、このチャットのままです。話題が変わったら、新しいチャットです。」</li>
+          </ul>
+          <h2>つまずきやすい点</h2>
+          <ul>
+            <li>送信を押さずに、待つことがあります。</li>
+            <li>返事を読まずに、次へ行きたくなることがあります。最後まで読むよう声をかけます。</li>
+            <li>本物の画面では、ボタンの名前や場所が違います。場所の暗記ではなく、流れを見ます。</li>
+            <li>キーボードの人は、Tabで移動し、Enterで決定できます。</li>
+          </ul>
+        </div>
+      </div>
+      <noscript>
+        <p class="feedback retry">この練習は、JavaScript をオンにして開いてください。</p>
+      </noscript>
+    </main>
+    <footer class="site-footer">
+      <p>生成AI練習帖。コースB、画面の操作です。</p>
+    </footer>
+  </div>
+  <script src="js/supporter.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/stage.js"></script>
+  <script src="js/stage-02.js"></script>
+</body>
+</html>
