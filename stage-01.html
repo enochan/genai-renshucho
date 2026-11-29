@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title>AIってなに？｜生成AI練習帖</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ</a>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="site-name" href="./index.html">マップへ戻る</a>
+      <p class="header-note">練習用。本物のAIには、つなぎません。</p>
+    </header>
+    <main id="main" tabindex="-1">
+      <p class="kicker kicker-intro">導入</p>
+      <h1>AIってなに？</h1>
+      <div data-already></div>
+      <p class="step-status" data-step-status aria-live="polite">ステップを読み込んでいます。</p>
+      <ol class="step-dots" data-step-dots aria-label="このステージのステップ"></ol>
+      <section class="sheet" aria-labelledby="step-title">
+        <h2 id="step-title" data-step-title tabindex="-1">読み込み中</h2>
+        <div data-step-panel></div>
+      </section>
+      <div class="step-nav">
+        <button type="button" data-prev>前のステップ</button>
+        <button type="button" class="primary" data-next disabled>次へ</button>
+      </div>
+      <div class="supporter">
+        <button type="button" class="supporter-toggle" data-supporter-toggle aria-expanded="false" aria-controls="supporter-panel">支援者メモを見る</button>
+        <div id="supporter-panel" data-supporter-panel hidden>
+          <h2>ねらい</h2>
+          <p>生成AIを、何でも知る人ではなく、文章を作る道具として見られるようにします。得意と苦手を、自分の手で分けます。</p>
+          <h2>声かけ例</h2>
+          <ul>
+            <li>「これは人ではありません。文章を作る道具です。」</li>
+            <li>「下書きは得意です。今のニュースを、まちがえずに知るのは苦手です。」</li>
+            <li>「決めるのは、利用者本人と支援者です。」</li>
+          </ul>
+          <h2>つまずきやすい点</h2>
+          <ul>
+            <li>「いつも本当のことを言う」を、得意にしがちです。それらしい文でも、事実と違うことがあります。</li>
+            <li>苦手でも、悪いわけではありません。苦手なことは、人がたしかめます。</li>
+            <li>急がせないでください。1枚ずつで大丈夫です。</li>
+          </ul>
+        </div>
+      </div>
+      <noscript>
+        <p class="feedback retry">この練習は、JavaScript をオンにして開いてください。</p>
+      </noscript>
+    </main>
+    <footer class="site-footer">
+      <p>生成AI練習帖。導入の練習です。</p>
+    </footer>
+  </div>
+  <script src="js/supporter.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/stage.js"></script>
+  <script src="js/stage-01.js"></script>
+</body>
+</html>
