@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title>生成AI練習帖</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ</a>
+  <div class="wrap">
+    <header class="site-header">
+      <p class="site-name">生成AI練習帖</p>
+      <p class="header-note">練習用。本物のAIには、つなぎません。</p>
+    </header>
+    <main id="main" tabindex="-1">
+      <h1><ruby>生成<rp>（</rp><rt>せいせい</rt><rp>）</rp></ruby>AI<ruby>練習帖<rp>（</rp><rt>れんしゅうちょう</rt><rp>）</rp></ruby></h1>
+      <p class="lead"><ruby>就労移行支援<rp>（</rp><rt>しゅうろういこうしえん</rt><rp>）</rp></ruby>の訓練で、生成AIの使い方を、少しずつ手で覚えます。</p>
+      <p>このサイトの返事は、練習用の作り物です。本物の Gemini や ChatGPT には、つなぎません。</p>
+      <p>コースは3つです。Aは<ruby>個人情報<rp>（</rp><rt>こじんじょうほう</rt><rp>）</rp></ruby>。Bは画面の操作。Cは頼み方です。</p>
+      <p>初めての人は、導入の次に、Aの「入れてはいけない情報」がおすすめです。</p>
+      <p>キーボードでも進めます。Tabで移動して、Enterで決めます。間違えても、やり直せます。</p>
+      <p id="progress-summary" aria-live="polite">読み込んでいます。</p>
+      <div class="reset-box">
+        <button type="button" id="reset-open">進捗をリセット</button>
+        <div id="reset-panel" hidden>
+          <p id="reset-help">スタンプを全部消します。練習は、また最初からできます。</p>
+          <div class="reset-actions">
+            <button type="button" class="primary" id="reset-do" aria-describedby="reset-help">スタンプを消す</button>
+            <button type="button" id="reset-cancel">やめる</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="course course-intro" aria-labelledby="course-intro">
+        <h2 id="course-intro"><span class="mark">導入</span>まず、知る</h2>
+        <p>生成AIが何か。得意なことと、苦手なことを分けます。</p>
+        <div class="stage-list">
+          <a class="stage-card" href="stage-01.html" data-stage-id="intro" data-cleared="false">
+            <span class="stage-kicker">導入・いまできる</span>
+            <span class="stage-title">AIってなに？</span>
+            <span class="stage-desc">得意なことと、苦手なことを分けます。</span>
+            <span class="stage-meta">4つのステップ</span>
+            <span class="stamp" data-stamp hidden>できた</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="course course-a" aria-labelledby="course-a">
+        <h2 id="course-a"><span class="mark">A</span>個人情報</h2>
+        <p>入れてはいけない情報、伏せ字、設定や履歴の考え方です。</p>
+        <div class="stage-list">
+          <a class="stage-card" href="stage-04.html" data-stage-id="keep-private" data-cleared="false">
+            <span class="stage-kicker">コースA・いまできる</span>
+            <span class="stage-title">入れてはいけない情報</span>
+            <span class="stage-desc">入れてよいものと、入れないものを分けます。伏せ字にもします。</span>
+            <span class="stage-meta">5つのステップ</span>
+            <span class="stamp" data-stamp hidden>できた</span>
+          </a>
+        </div>
+        <h3>このコースの、このあと</h3>
+        <ul class="later-list">
+          <li><span>設定の考え方（履歴と、学習への利用）</span><span class="later">これから</span></li>
+          <li><span>履歴を残すか、消すか</span><span class="later">これから</span></li>
+        </ul>
+      </section>
+
+      <section class="course course-b" aria-labelledby="course-b">
+        <h2 id="course-b"><span class="mark">B</span>画面の操作</h2>
+        <p>新しいチャット、履歴、聞き直し、コピー、ファイル、音声入力などです。Gemini と ChatGPT の共通の流れを練習します。</p>
+        <div class="stage-list">
+          <a class="stage-card" href="stage-02.html" data-stage-id="first-chat" data-cleared="false">
+            <span class="stage-kicker">コースB・いまできる</span>
+            <span class="stage-title">はじめての質問</span>
+            <span class="stage-desc">書いて、送って、読んで、もう一度聞いて、新しいチャットを作ります。</span>
+            <span class="stage-meta">5つのステップ</span>
+            <span class="stamp" data-stamp hidden>できた</span>
+          </a>
+        </div>
+        <h3>このコースの、このあと</h3>
+        <ul class="later-list">
+          <li><span>返事をコピーする、聞き直す</span><span class="later">これから</span></li>
+          <li><span>チャットの履歴</span><span class="later">これから</span></li>
+          <li><span>ファイルや画像を渡す</span><span class="later">これから</span></li>
+          <li><span>声で入力する</span><span class="later">これから</span></li>
+        </ul>
+      </section>
+
+      <section class="course course-c" aria-labelledby="course-c">
+        <h2 id="course-c"><span class="mark">C</span>頼み方</h2>
+        <p>何を、誰向けに、どんな形で頼むか。条件、例、役割、段階的に頼む、答えの確認です。</p>
+        <div class="stage-list">
+          <a class="stage-card" href="stage-03.html" data-stage-id="clear-request" data-cleared="false">
+            <span class="stage-kicker">コースC・いまできる</span>
+            <span class="stage-title">伝わる頼み方</span>
+            <span class="stage-desc">何を、誰向けに、どんな形で、を選んで見比べます。</span>
+            <span class="stage-meta">5つのステップ</span>
+            <span class="stamp" data-stamp hidden>できた</span>
+          </a>
+        </div>
+        <h3>このコースの、このあと</h3>
+        <ul class="later-list">
+          <li><span>条件と、例を足す</span><span class="later">これから</span></li>
+          <li><span>役割を決めて、段階的に頼む</span><span class="later">これから</span></li>
+          <li><span>答えをたしかめる</span><span class="later">これから</span></li>
+          <li><span>文章を整える、要約する</span><span class="later">これから</span></li>
+        </ul>
+      </section>
+
+      <section class="course course-end" aria-labelledby="course-end">
+        <h2 id="course-end">仕事につなぐ</h2>
+        <p>AとCを、就職活動の場面で使います。まだページはありません。</p>
+        <h3>このあと</h3>
+        <ul class="later-list">
+          <li><span>就活での使い方と注意</span><span class="later">これから</span></li>
+        </ul>
+      </section>
+
+      <p>「これから」の項目は、まだページがありません。いま開いて練習できるのは、4つです。</p>
+
+      <div class="supporter">
+        <button type="button" class="supporter-toggle" data-supporter-toggle aria-expanded="false" aria-controls="supporter-panel">支援者メモを見る</button>
+        <div id="supporter-panel" data-supporter-panel hidden>
+          <h2>ねらい</h2>
+          <p>今日やるステージを決めて、利用者が自分の手で操作できるようにします。</p>
+          <h2>声かけ例</h2>
+          <ul>
+            <li>「今日は1つだけやります。間違えても、やり直せます。」</li>
+            <li>「スタンプは、急がなくてよいです。」</li>
+          </ul>
+          <h2>つまずきやすい点</h2>
+          <ul>
+            <li>先に進めたくなることがあります。1画面が終わってから、次へ行きます。</li>
+            <li>初めての人は、導入の次に、個人情報のステージがおすすめです。</li>
+            <li>進捗は、その人のブラウザにだけ残ります。支援者の画面とは、まだ共有できません。</li>
+          </ul>
+        </div>
+      </div>
+      <noscript>
+        <p class="feedback retry">この練習は、JavaScript をオンにして開いてください。</p>
+      </noscript>
+    </main>
+    <footer class="site-footer">
+      <p>生成AI練習帖。就労移行支援の訓練で使う、練習サイトです。</p>
+    </footer>
+  </div>
+  <script src="js/supporter.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>
